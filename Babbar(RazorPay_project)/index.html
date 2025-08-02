@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RazorPay</title>
+    <link rel="stylesheet" href="/src/output.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=arrow_forward" />
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="bg-[#02042a]">
+        <div class="relative w-[1080px] mx-auto flex items-center justify-between">
+            <!-- logo -->
+            <a href="#" class="cursor-pointer py-7 pr7">
+                <img class="w-36" src="/Babbar(RazorPay_project)/images/logo.svg" alt="">
+            </a>
+            <!-- Links -->
+            <ul class="flex h-16 gap-x-5">
+                <li class="text-white py-4 mt-1 hover:text-[#2b84ea] cursor-pointer transition-all duration-200 group">
+                    <a href="#">Payments</a>
+                    <div class="w-full h-1 mt-5 bg-[#2b84ea] bottom-0 hidden group-hover:block transition-all duration-200"></div>
+                </li>
+                <li class="text-white py-4 mt-1 hover:text-[#2b84ea] cursor-pointer transition-all duration-200 group">
+                    <a href="#">Banking</a>
+                    <div class="w-full h-1 mt-5 bg-[#2b84ea] bottom-0 hidden group-hover:block transition-all duration-200"></div>
+                </li>
+                <li class="text-white py-4 mt-1 hover:text-[#2b84ea] cursor-pointer transition-all duration-200 group">
+                    <a href="#">Corporate Card</a>
+                </li>
+                <li class="text-white py-4 mt-1 hover:text-[#2b84ea] cursor-pointer transition-all duration-200 group">
+                    <a href="#">Payroll</a>
+                </li>
+                <li class="text-white py-4 mt-1 hover:text-[#2b84ea] cursor-pointer transition-all duration-200 group">
+                    <a href="#">Resources</a>
+                    <div class="w-full h-1 mt-5 bg-[#2b84ea] bottom-0 hidden group-hover:block transition-all duration-200"></div>
+                </li>
+                <li class="text-white py-4 mt-1 hover:text-[#2b84ea] cursor-pointer transition-all duration-200 group">
+                    <a href="#">Support</a>
+                    <div class="w-full h-1 mt-5 bg-[#2b84ea] bottom-0 hidden group-hover:block transition-all duration-200"></div>
+                </li>
+                <li class="text-white py-4 mt-1 hover:text-[#2b84ea] cursor-pointer transition-all duration-200 group">
+                    <a href="#">Pricing</a>
+                    <div class="w-full h-1 mt-5 bg-[#2b84ea] bottom-0 hidden group-hover:block transition-all duration-200"></div>
+                </li>
+            </ul>
+            <!-- Flag and Login/Signup -->
+            <div class="flex gap-x-5">
+                <img class="h-5 mt-3" src="/Babbar(RazorPay_project)/images/india-flag.svg" alt="">
+                <button class="text-white py-3 px-5 cursor-pointer border-2 rounded-xl hover:text-[#2b84ea] text-sm font-bold">Login</button>
+                <button class="text-black py-3 px-5 cursor-pointer border-2 rounded-xl hover:text-[#2b84ea] text-sm font-bold bg-white">SignUp</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative bg-[#02042a]">
+        <!-- information and image -->
+        <div class="w-10/12 flex flex-row justify-between items-center mx-auto max-w-[1080px]">
+            <!-- Left Part -->
+            <div class="space-y-5">
+                <h1 class="font-bold text-3xl leading-10 text-white">Power Your Finance, Grow your business</h1>
+                <div class="h-1 w-6 bg-[#61cea6]"></div>
+                <p class="text-white opacity-90 leading-7 text-lg ">Accept payments from customer. Automate payouts to vendors and employees. Never run out of work capital</p>
+                <button class="bg-[#2b84ea] text-white rounded-md font-bold hover:bg-[#0b72e7] transition-all duration-200 p-3 h-12 cursor-pointer">Sign Up Now</button>
+            </div>
+            <!-- Right Part -->
+            <img class="w-full max-w-[680px]" src="/Babbar(RazorPay_project)/images/hero-illustration.jpg" alt="">
+        </div>
+        <!-- Shape part -->
+        <div class="absolute left-0 right-0 w-full">
+            <img class="w-full object-fill scale-x-100" src="/Babbar(RazorPay_project)/images/hero-shape.svg" alt="">
+        </div>
+    </section>
+
+    <!-- Feature Section 1 -->
+    <section class="relative mt-36 overflow-hidden">
+        <img class="absolute -top-36 left-40 inline-block" width="233" height="167" src="/Babbar(RazorPay_project)/images/feature-section1-dottedrows.png" alt="" loading="lazy" >
+        <img class="absolute top-1 right-0 inline-block rotate-180" width="233" height="167" src="/Babbar(RazorPay_project)/images/feature-section1-dottedrows.png" alt="" loading="lazy">
+        <div class="relative w-11/12 max-w-[1080px] mx-auto pt-4">
+            <!-- heading -->
+            <h2 class="font-bolder text-center text-2xl leading-[1.2]">Accept Payments with Razorpay Payment Suite</h2>
+            <div class="w-6 h-1 bg-[#61cea6] mx-auto mt-4 mb-6"></div>
+            <!-- Content box -->
+            <div class="w-full min-h-[520px] bg-white flex rounded-md relative p-10 py-12 border-2 border-gray-200">
+                <!-- Left -->
+                 <div class="flex flex-col justify-between w-full">
+                    <h3 class="text-3xl leading-10 font-bold max-w-[500px]">
+                       Supercharge your business with all-powerful <span class="text-[#2b84ea]">Payment Gateway</span>
+                    </h3>
+                    <ul class="space-y-2">
+                       <li class="flex items-center space-x-2">
+                            <i class="fas fa-check text-green-500"></i>
+                            <span>100+ payment method</span>
+                       </li>
+                       <li class="flex items-center space-x-2">
+                            <i class="fas fa-check text-green-500"></i>
+                            <span>Industry leading success rate</span>
+                       </li>
+                       <li class="flex items-center space-x-2">
+                            <i class="fas fa-check text-green-500"></i>
+                            <span>Superiour checkout experience</span>
+                       </li>
+                       <li class="flex items-center space-x-2">
+                            <i class="fas fa-check text-green-500"></i>
+                            <span>Easy to Integrate</span>
+                       </li>
+                       <li class="flex items-center space-x-2">
+                            <i class="fas fa-check text-green-500"></i>
+                            <span>Instant settlement from day 1</span>
+                       </li>
+                       <li class="flex items-center space-x-2">
+                            <i class="fas fa-check text-green-500"></i>
+                            <span>In-depth Reporting and Insights</span>
+                       </li>
+                    </ul>
+                    <div class="flex items-center gap-x-4">
+                        <div>
+                            <button class="bg-[#2b84ea] w-fit text-white py-[14px] px-[18px] rounded-md font-bold hover:bg-[#0b72e7] translate-all duration-200 cursor-pointer">Sign Up Now</button>
+                            <span class="material-symbols-outlined">arrow_forward</span>
+                        </div>
+                       <div class="flex items-center cursor-pointer group space-x-1.5">
+                           <a href="#" class="font-bold text-[#2b84ea] group-hover:text-[#0b72e7] transition-all duration-200">Know more</a>
+                           <i class="fa-solid fa-chevron-right text-[#2b84ea] hover:text-[#0b72e7] transition-all duration-200"></i>
+                       </div>
+                    </div>
+                </div>
+                <!-- Right -->
+                <img class="absolute max-w-[600px] right-0 bottom-0" src="/Babbar(RazorPay_project)/images/payment-suite.png" alt="">
+            </div>
+            <!-- Cards -->
+            <div class="w-full grid grid-cols-3 gap-4 grid-rows-2 mt-10">
+                <!-- Box 1 -->
+                <div class="w-full min-h-60 relative cursor-pointer shadow-sm shadow-neutral-400 hover:shadow-xl transition-all duration-200 rounded-lg">
+                    <img class="bg-[#2b84ea] absolute right-3 top-3 w-12 h-12 rounded-full z-[8] transition-all duration-200 hover:bg-[#7cb9ff]" src="/Babbar(RazorPay_project)/images/payment-link-icon.svg" alt="">
+                    <!-- Box corner cut shape -->
+                    <svg
+                        viewBox="0 0 349.32501220703125 225"
+                        xmlns="http://www.w3.org/2000/svg"
+                        preserveAspectRatio="none"
+                        class="stroke-1 stroke-[#818597] h-full w-full absolute z-[9] transition-all duration-200"
+                        style="stroke-opacity: 0.15"
+                        >
+                        <path
+                            d="m 0 6 
+                            a 6 6 0 0 1 6 -6 
+                            h 250.32501220703125 
+                            a 16 16 0 0 1 11 5 
+                            l 77 77 
+                            a 16 16 0 0 1 5 11 
+                            v 126 
+                            a 6 6 0 0 1 -6 6 
+                            h -337.32501220703125 
+                            a 6 6 0 0 1 -6 -6 
+                            z"
+                            fill="#fff">
+                        </path>
+                    </svg>
+                    <!-- Box Content -->
+                    <div class="z-[100] absolute h-full w-full flex flex-col justify-between pl-5 py-6 pr-8">
+                        <!-- Text part -->
+                        <div>
+                            <h3 class="font-bold text-[#162f56] leading-[1.2] text-[1.375rem]">Payment Links</h3>
+                            <p class="text-[#525a76] mt-6">Share payment link via an email, sms, messenger, chatbot, etc. and get paid immediately </p>
+                        </div>
+                        <!-- Hyperlink Know more -->
+                        <div class="flex items-center cursor-pointer group space-x-1.5">
+                            <a href="#" class="font-bold text-[#2b84ea] group-hover:text-[#0b72e7] transition-all duration-200">Know more</a>
+                            <i class="fa-solid fa-chevron-right text-[#2b84ea] hover:text-[#0b72e7] transition-all duration-200"></i>
+                        </div>
+                    </div>
+                </div>
+                <!-- Box 2 -->
+                <div class="w-full min-h-60 relative cursor-pointer shadow-sm shadow-neutral-400 hover:shadow-xl transition-all duration-200 rounded-lg">
+                    <img class="bg-[#2b84ea] absolute right-3 top-3 w-12 h-12 rounded-full z-[8] transition-all duration-200" src="/Babbar(RazorPay_project)/images/payment-link-icon.svg" alt="">
+                    <!-- Box corner cut shape -->
+                    <svg
+                        viewBox="0 0 349.32501220703125 225"
+                        xmlns="http://www.w3.org/2000/svg"
+                        preserveAspectRatio="none"
+                        class="stroke-1 stroke-[#818597] h-full w-full absolute z-[9] transition-all duration-200"
+                        style="stroke-opacity: 0.15"
+                        >
+                        <path
+                            d="m 0 6 
+                            a 6 6 0 0 1 6 -6 
+                            h 250.32501220703125 
+                            a 16 16 0 0 1 11 5 
+                            l 77 77 
+                            a 16 16 0 0 1 5 11 
+                            v 126 
+                            a 6 6 0 0 1 -6 6 
+                            h -337.32501220703125 
+                            a 6 6 0 0 1 -6 -6 
+                            z"
+                            fill="#fff">
+                        </path>
+                    </svg>
+                    <!-- Box Content -->
+                    <div class="z-[100] absolute h-full w-full flex flex-col justify-between pl-5 py-6 pr-8">
+                        <!-- Text part -->
+                        <div>
+                            <h3 class="font-bold text-[#162f56] leading-[1.2] text-[1.375rem]">Payment Links</h3>
+                            <p class="text-[#525a76] mt-6">Share payment link via an email, sms, messenger, chatbot, etc. and get paid immediately </p>
+                        </div>
+                        <!-- Hyperlink Know more -->
+                        <div class="flex items-center cursor-pointer group space-x-1.5">
+                            <a href="#" class="font-bold text-[#2b84ea] group-hover:text-[#0b72e7] transition-all duration-200">Know more</a>
+                            <i class="fa-solid fa-chevron-right text-[#2b84ea] hover:text-[#0b72e7] transition-all duration-200"></i>
+                        </div>
+                    </div>
+                </div>
+                <!-- Box 3 -->
+                <div class="w-full min-h-60 relative cursor-pointer shadow-sm shadow-neutral-400 hover:shadow-xl transition-all duration-200 rounded-lg">
+                    <img class="bg-[#2b84ea] absolute right-3 top-3 w-12 h-12 rounded-full z-[8] transition-all duration-200" src="/Babbar(RazorPay_project)/images/payment-link-icon.svg" alt="">
+                    <!-- Box corner cut shape -->
+                    <svg
+                        viewBox="0 0 349.32501220703125 225"
+                        xmlns="http://www.w3.org/2000/svg"
+                        preserveAspectRatio="none"
+                        class="stroke-1 stroke-[#818597] h-full w-full absolute z-[9] transition-all duration-200"
+                        style="stroke-opacity: 0.15"
+                        >
+                        <path
+                            d="m 0 6 
+                            a 6 6 0 0 1 6 -6 
+                            h 250.32501220703125 
+                            a 16 16 0 0 1 11 5 
+                            l 77 77 
+                            a 16 16 0 0 1 5 11 
+                            v 126 
+                            a 6 6 0 0 1 -6 6 
+                            h -337.32501220703125 
+                            a 6 6 0 0 1 -6 -6 
+                            z"
+                            fill="#fff">
+                        </path>
+                    </svg>
+                    <!-- Box Content -->
+                    <div class="z-[100] absolute h-full w-full flex flex-col justify-between pl-5 py-6 pr-8">
+                        <!-- Text part -->
+                        <div>
+                            <h3 class="font-bold text-[#162f56] leading-[1.2] text-[1.375rem]">Payment Links</h3>
+                            <p class="text-[#525a76] mt-6">Share payment link via an email, sms, messenger, chatbot, etc. and get paid immediately </p>
+                        </div>
+                        <!-- Hyperlink Know more -->
+                        <div class="flex items-center cursor-pointer group space-x-1.5">
+                            <a href="#" class="font-bold text-[#2b84ea] group-hover:text-[#0b72e7] transition-all duration-200">Know more</a>
+                            <i class="fa-solid fa-chevron-right text-[#2b84ea] hover:text-[#0b72e7] transition-all duration-200"></i>
+                        </div>
+                    </div>
+                </div>
+                <!-- Box 4 -->
+                <div class="w-full min-h-60 relative cursor-pointer shadow-sm shadow-neutral-400 hover:shadow-xl transition-all duration-200 rounded-lg">
+                    <img class="bg-[#2b84ea] absolute right-3 top-3 w-12 h-12 rounded-full z-[8] transition-all duration-200" src="/Babbar(RazorPay_project)/images/payment-link-icon.svg" alt="">
+                    <!-- Box corner cut shape -->
+                    <svg
+                        viewBox="0 0 349.32501220703125 225"
+                        xmlns="http://www.w3.org/2000/svg"
+                        preserveAspectRatio="none"
+                        class="stroke-1 stroke-[#818597] h-full w-full absolute z-[9] transition-all duration-200"
+                        style="stroke-opacity: 0.15"
+                        >
+                        <path
+                            d="m 0 6 
+                            a 6 6 0 0 1 6 -6 
+                            h 250.32501220703125 
+                            a 16 16 0 0 1 11 5 
+                            l 77 77 
+                            a 16 16 0 0 1 5 11 
+                            v 126 
+                            a 6 6 0 0 1 -6 6 
+                            h -337.32501220703125 
+                            a 6 6 0 0 1 -6 -6 
+                            z"
+                            fill="#fff">
+                        </path>
+                    </svg>
+                    <!-- Box Content -->
+                    <div class="z-[100] absolute h-full w-full flex flex-col justify-between pl-5 py-6 pr-8">
+                        <!-- Text part -->
+                        <div>
+                            <h3 class="font-bold text-[#162f56] leading-[1.2] text-[1.375rem]">Payment Links</h3>
+                            <p class="text-[#525a76] mt-6">Share payment link via an email, sms, messenger, chatbot, etc. and get paid immediately </p>
+                        </div>
+                        <!-- Hyperlink Know more -->
+                        <div class="flex items-center cursor-pointer group space-x-1.5">
+                            <a href="#" class="font-bold text-[#2b84ea] group-hover:text-[#0b72e7] transition-all duration-200">Know more</a>
+                            <i class="fa-solid fa-chevron-right text-[#2b84ea] hover:text-[#0b72e7] transition-all duration-200"></i>
+                        </div>
+                    </div>
+                </div>
+                <!-- Box 5 -->
+                <div class="w-full min-h-60 relative cursor-pointer shadow-sm shadow-neutral-400 hover:shadow-xl transition-all duration-200 rounded-lg">
+                    <img class="bg-[#2b84ea] absolute right-3 top-3 w-12 h-12 rounded-full z-[8] transition-all duration-200" src="/Babbar(RazorPay_project)/images/payment-link-icon.svg" alt="">
+                    <!-- Box corner cut shape -->
+                    <svg
+                        viewBox="0 0 349.32501220703125 225"
+                        xmlns="http://www.w3.org/2000/svg"
+                        preserveAspectRatio="none"
+                        class="stroke-1 stroke-[#818597] h-full w-full absolute z-[9] transition-all duration-200"
+                        style="stroke-opacity: 0.15"
+                        >
+                        <path
+                            d="m 0 6 
+                            a 6 6 0 0 1 6 -6 
+                            h 250.32501220703125 
+                            a 16 16 0 0 1 11 5 
+                            l 77 77 
+                            a 16 16 0 0 1 5 11 
+                            v 126 
+                            a 6 6 0 0 1 -6 6 
+                            h -337.32501220703125 
+                            a 6 6 0 0 1 -6 -6 
+                            z"
+                            fill="#fff">
+                        </path>
+                    </svg>
+                    <!-- Box Content -->
+                    <div class="z-[100] absolute h-full w-full flex flex-col justify-between pl-5 py-6 pr-8">
+                        <!-- Text part -->
+                        <div>
+                            <h3 class="font-bold text-[#162f56] leading-[1.2] text-[1.375rem]">Payment Links</h3>
+                            <p class="text-[#525a76] mt-6">Share payment link via an email, sms, messenger, chatbot, etc. and get paid immediately </p>
+                        </div>
+                        <!-- Hyperlink Know more -->
+                        <div class="flex items-center cursor-pointer group space-x-1.5">
+                            <a href="#" class="font-bold text-[#2b84ea] group-hover:text-[#0b72e7] transition-all duration-200">Know more</a>
+                            <i class="fa-solid fa-chevron-right text-[#2b84ea] hover:text-[#0b72e7] transition-all duration-200"></i>
+                        </div>
+                    </div>
+                </div>
+                <!-- Box 6 -->
+                <div class="w-full min-h-60 relative cursor-pointer shadow-sm shadow-neutral-400 hover:shadow-xl transition-all duration-200 rounded-lg">
+                    <img class="bg-[#2b84ea] absolute right-3 top-3 w-12 h-12 rounded-full z-[8] transition-all duration-200" src="/Babbar(RazorPay_project)/images/payment-link-icon.svg" alt="">
+                    <!-- Box corner cut shape -->
+                    <svg
+                        viewBox="0 0 349.32501220703125 225"
+                        xmlns="http://www.w3.org/2000/svg"
+                        preserveAspectRatio="none"
+                        class="stroke-1 stroke-[#818597] h-full w-full absolute z-[9] transition-all duration-200"
+                        style="stroke-opacity: 0.15"
+                        >
+                        <path
+                            d="m 0 6 
+                            a 6 6 0 0 1 6 -6 
+                            h 250.32501220703125 
+                            a 16 16 0 0 1 11 5 
+                            l 77 77 
+                            a 16 16 0 0 1 5 11 
+                            v 126 
+                            a 6 6 0 0 1 -6 6 
+                            h -337.32501220703125 
+                            a 6 6 0 0 1 -6 -6 
+                            z"
+                            fill="#fff">
+                        </path>
+                    </svg>
+                    <!-- Box Content -->
+                    <div class="z-[100] absolute h-full w-full flex flex-col justify-between pl-5 py-6 pr-8">
+                        <!-- Text part -->
+                        <div>
+                            <h3 class="font-bold text-[#162f56] leading-[1.2] text-[1.375rem]">Payment Links</h3>
+                            <p class="text-[#525a76] mt-6">Share payment link via an email, sms, messenger, chatbot, etc. and get paid immediately </p>
+                        </div>
+                        <!-- Hyperlink Know more -->
+                        <div class="flex items-center cursor-pointer group space-x-1.5">
+                            <a href="#" class="font-bold text-[#2b84ea] group-hover:text-[#0b72e7] transition-all duration-200">Know more</a>
+                            <i class="fa-solid fa-chevron-right text-[#2b84ea] hover:text-[#0b72e7] transition-all duration-200"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature Section 2 -->
+    <section class="pb-[500px] mt-2 pt-[10rem]">
+        <div class="w-10/12 max-w-[1080px] pt-[2rem] pb-[500px] mx-auto relative">
+            <h2 class="text-center text-2xl leading-[1.2] text-black font-bold">Explore Razorpay Business Banking</h2>
+            <div class="w-6 h-1 bg-[#61cea6] mx-auto mt-4 mb-20"></div>
+            <!-- Main Feature box -->
+            <div class="w-full min-h-[440px] flex flex-col relative">
+                <img class="absolute -top-[142px] -left-[140px] w-[200px]" src="/Babbar(RazorPay_project)/images/x-flame-1.png" alt="" loading="lazy">
+                <img class="absolute top-[150px] -right-[180px] w-[270px]" src="/Babbar(RazorPay_project)/images/x-flame-2.png" alt="" loading="lazy">
+                <!-- Content Box -->
+                <div class="relative w-full bg-[#181c2e] p-10 py-12 border border-slate-700 z-20 rounded-md h-[512px] mb-5">
+                    <!-- Left Part -->
+                    <div class="flex flex-col justify-between items-start h-full w-full gap-12 z-20">
+                        <h3 class="text-[28px] text-white font-bold leading-10 max-w-[500px]">Manage your company’s finances with
+                            <img width="168px" height="32px" class="inline" src="/Babbar(RazorPay_project)/images/razorpayX.svg" alt="">
+                            <span class="text-[#61cea6]">Business Banking</span>
+                        </h3>
+                        <ul class="space-y-2">
+                            <li class="text-white flex items-center space-x-2">
+                                <i class="fas fa-check text-green-500"></i>
+                                <span>Open a fully digital current account</span>
+                            </li>
+                            <li class="text-white flex items-center space-x-2">
+                                <i class="fas fa-check text-green-500"></i>
+                                <span>Automate payables & compliment payments</span>
+                            </li>
+                            <li class="text-white flex items-center space-x-2">
+                                <i class="fas fa-check text-green-500"></i>
+                                <span>Simplify and track spends with Corporate cards</span>
+                            </li>
+                            <li class="text-white flex items-center space-x-2">
+                                <i class="fas fa-check text-green-500"></i>
+                                <span>View financial insights at a glance</span>
+                            </li>
+                        </ul>
+                        <div class="flex w-full items-center space-x-4">
+                            <button class="bg-[#2b84ea] w-40 flex justify-start items-center text-white py-[14px] px-[18px] rounded-md font-bold hover:bg-[#0b72e7] translate-all duration-200 cursor-pointer relative">
+                                Sign Up
+                                <div class="w-12 h-[60px] bg-[#61cea6] absolute right-4 skew-x-[15deg] flex items-center justify-center hover:bg-[#61cea6cc]">
+                                    <svg
+                                        viewBox="0 0 24 24"
+                                        focusable="false"
+                                        class="w-[20px] h-[20px] -skew-x-[20deg]"
+                                        >
+                                        <path
+                                          fill="currentColor"
+                                          d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"
+                                        ></path>
+                                    </svg>
+                                </div>
+                            </button>
+                            <div class="flex items-center cursor-pointer group space-x-1.5">
+                                <a href="#" class="font-bold text-[#2b84ea] group-hover:text-[#0b72e7] transition-all duration-200">Know more</a>
+                                <i class="fa-solid fa-chevron-right text-[#2b84ea] hover:text-[#0b72e7] transition-all duration-200"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Right Part -->
+                    <img class="max-w-[600px] absolute right-2 bottom-5" src="/Babbar(RazorPay_project)/images/buisness-banking.png" alt="">
+                </div>
+                <!-- Card box -->
+                <div class="grid grid-cols-3 grid-rows-1 space-x-5">
+                    <!-- Box 1 -->
+                    <div class="w-full min-h-60 relative cursor-pointer shadow-sm shadow-neutral-400 hover:shadow-xl transition-all duration-200 rounded-lg >
+                        <img src="class="bg-[#2b84ea] absolute right-3 top-3 w-12 h-12 rounded-full z-[8] transition-all duration-200 hover:bg-[#7cb9ff]" src="/Babbar(RazorPay_project)/images/payment-link-icon.svg" alt="">
+                        <!-- Box corner cut shape -->
+                        <svg viewBox="0 0 349.32501220703125 225" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" class="stroke-1 stroke-[#818597] h-full w-full absolute z-[9] transition-all duration-200" style="stroke-opacity: 0.15">
+                            <path d="m 0 6 
+                                a 6 6 0 0 1 6 -6 
+                                h 250.32501220703125 
+                                a 16 16 0 0 1 11 5 
+                                l 77 77 
+                                a 16 16 0 0 1 5 11 
+                                v 126 
+                                a 6 6 0 0 1 -6 6 
+                                h -337.32501220703125 
+                                a 6 6 0 0 1 -6 -6 
+                                z" fill="#fff">
+                            </path>
+                        </svg>
+                        <!-- Box Content -->
+                        <div class="z-[100] absolute h-full w-full flex flex-col justify-between pl-5 py-6 pr-8">
+                            <!-- Text part -->
+                            <div>
+                                <h3 class="font-bold text-[#162f56] leading-[1.2] text-[1.375rem]">Payment Links</h3>
+                                <p class="text-[#525a76] mt-6">Share payment link via an email, sms, messenger, chatbot, etc. and get paid immediately </p>
+                            </div>
+                            <!-- Hyperlink Know more -->
+                            <div class="flex items-center cursor-pointer group space-x-1.5">
+                                <a href="#" class="font-bold text-[#2b84ea] group-hover:text-[#0b72e7] transition-all duration-200">Know more</a>
+                                <i class="fa-solid fa-chevron-right text-[#2b84ea] hover:text-[#0b72e7] transition-all duration-200"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Box 2 -->
+                    <div class="w-full min-h-60 relative cursor-pointer shadow-sm shadow-neutral-400 hover:shadow-xl transition-all duration-200 rounded-lg mx-1.5">
+                        <img class="w-12 h-24 absolute bottom-4 right-10 z-10" src="/Babbar(RazorPay_project)/images/x-flame-1.png" alt="">
+                        <img class="bg-[#2b84ea] absolute right-3 top-3 w-12 h-12 rounded-full z-[8] transition-all duration-200 hover:bg-[#7cb9ff]" src="/Babbar(RazorPay_project)/images/payment-link-icon.svg" alt="">
+                        <!-- Box corner cut shape -->
+                        <svg viewBox="0 0 349.32501220703125 225" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" class="stroke-1 stroke-[#818597] h-full w-full absolute z-[9] transition-all duration-200" style="stroke-opacity: 0.15">
+                            <path d="m 0 6 
+                                a 6 6 0 0 1 6 -6 
+                                h 250.32501220703125 
+                                a 16 16 0 0 1 11 5 
+                                l 77 77 
+                                a 16 16 0 0 1 5 11 
+                                v 126 
+                                a 6 6 0 0 1 -6 6 
+                                h -337.32501220703125 
+                                a 6 6 0 0 1 -6 -6 
+                                z" fill="#fff">
+                            </path>
+                        </svg>
+                        <!-- Box Content -->
+                        <div class="z-[100] absolute h-full w-full flex flex-col justify-between pl-5 py-6 pr-8">
+                            <!-- Text part -->
+                            <div>
+                                <h3 class="font-bold text-[#162f56] leading-[1.2] text-[1.375rem]">Payment Links</h3>
+                                <p class="text-[#525a76] mt-6">Share payment link via an email, sms, messenger, chatbot, etc. and get paid immediately </p>
+                            </div>
+                            <!-- Hyperlink Know more -->
+                            <div class="flex items-center cursor-pointer group space-x-1.5">
+                                <a href="#" class="font-bold text-[#2b84ea] group-hover:text-[#0b72e7] transition-all duration-200">Know more</a>
+                                <i class="fa-solid fa-chevron-right text-[#2b84ea] hover:text-[#0b72e7] transition-all duration-200"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Box 3 -->
+                    <div class="w-full min-h-60 relative cursor-pointer shadow-sm shadow-neutral-400 hover:shadow-xl transition-all duration-200 rounded-lg">
+                        <img class="bg-[#2b84ea] absolute right-3 top-3 w-12 h-12 rounded-full z-[8] transition-all duration-200 hover:bg-[#7cb9ff]" src="/Babbar(RazorPay_project)/images/payment-link-icon.svg" alt="">
+                        <!-- Box corner cut shape -->
+                        <svg viewBox="0 0 349.32501220703125 225" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" class="stroke-1 stroke-[#818597] h-full w-full absolute z-[9] transition-all duration-200" style="stroke-opacity: 0.15">
+                            <path d="m 0 6 
+                                a 6 6 0 0 1 6 -6 
+                                h 250.32501220703125 
+                                a 16 16 0 0 1 11 5 
+                                l 77 77 
+                                a 16 16 0 0 1 5 11 
+                                v 126 
+                                a 6 6 0 0 1 -6 6 
+                                h -337.32501220703125 
+                                a 6 6 0 0 1 -6 -6 
+                                z" fill="#fff">
+                            </path>
+                        </svg>
+                        <!-- Box Content -->
+                        <div class="z-[100] absolute h-full w-full flex flex-col justify-between pl-5 py-6 pr-8">
+                            <!-- Text part -->
+                            <div>
+                                <h3 class="font-bold text-[#162f56] leading-[1.2] text-[1.375rem]">Payment Links</h3>
+                                <p class="text-[#525a76] mt-6">Share payment link via an email, sms, messenger, chatbot, etc. and get paid immediately </p>
+                            </div>
+                            <!-- Hyperlink Know more -->
+                            <div class="flex items-center cursor-pointer group space-x-1.5">
+                                <a href="#" class="font-bold text-[#2b84ea] group-hover:text-[#0b72e7] transition-all duration-200">Know more</a>
+                                <i class="fa-solid fa-chevron-right text-[#2b84ea] hover:text-[#0b72e7] transition-all duration-200"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Demo Box -->
+                <div class="w-full flex items-center justify-evenly border-[1px] border-slate-300  mb-24 gap-y-6 relative rounded-md p-8 mt-7">
+                    <p class="text-xl">
+                        Check out the live demo to learn how RazorpayX works.
+                        <span class="font-bold"> No sign-up required!</span>
+                    </p>
+                    <button class="bg-[#2b84ea] w-64 flex justify-start items-center text-white py-[14px] px-[18px] rounded-md font-bold hover:bg-[#0b72e7] translate-all duration-200 cursor-pointer relative">
+                        Checkout the demo
+                        <div class="w-12 h-[60px] bg-[#61cea6] absolute right-4 skew-x-[15deg] flex items-center justify-center hover:bg-[#61cea6cc]">
+                            <svg viewBox="0 0 24 24" focusable="false" class="w-[20px] h-[20px] -skew-x-[20deg]">
+                                <path fill="currentColor" d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"></path>
+                            </svg>
+                        </div>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+</body>
+</html>

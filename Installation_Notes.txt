@@ -1,0 +1,6 @@
+Tailwind css installation (CLI Based)
+ Step 1 = Type 'npm init' in terminal and it will create 'package.json' file
+ Step 2 = put 'npm install tailwindcss @tailwindcss/cli' in terminal and it will create folder as 'node_modules' and will generate one more json file as 'package-lock.json'
+ Step 3 = make folder src and make css file with name input and paste '@import "tailwindcss;' in it. it will generate output.css file in src folder
+ Step 4 = put 'npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch' in terminal everytime to start using TailwindCSS
+ Step 5 = we have to link output.css file with html file wherever we want to use tailwind css
